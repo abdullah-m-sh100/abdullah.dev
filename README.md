@@ -1,6 +1,6 @@
 # Abdullah — Portfolio
 
-Bilingual (Arabic / English) personal portfolio for a Front-End Developer, built
+Bilingual (Arabic / English) personal portfolio for a Full-Stack (MERN) Developer, built
 with Next.js 16 (App Router), React 19, TypeScript and Tailwind CSS v4.
 
 `CLAUDE.md` is the project's source of truth for brand, content and quality

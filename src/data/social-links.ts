@@ -21,7 +21,7 @@ export const socialLinks: SocialLink[] = [
   {
     id: 'linkedin',
     platform: 'linkedin',
-    url: 'https://www.linkedin.com/in/abdullah-abu-shamla/',
+    url: 'https://www.linkedin.com/in/abdullahabushamla/',
     handle: 'abdullah-abu-shamla',
     label: { en: 'LinkedIn', ar: 'LinkedIn' },
   },
